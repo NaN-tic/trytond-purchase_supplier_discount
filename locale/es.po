@@ -13,3 +13,11 @@ msgstr "Precio bruto"
 msgctxt "view:purchase.product_supplier.price:"
 msgid "%"
 msgstr "%"
+
+msgctxt "field:purchase.product_supplier.price,discount_rate:"
+msgid "Discount Rate"
+msgstr "% Descuento"
+
+msgctxt "view:purchase.product_supplier.price:"
+msgid "Discount"
+msgstr "Descuento"
